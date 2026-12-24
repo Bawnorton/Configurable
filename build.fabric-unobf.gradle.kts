@@ -30,7 +30,7 @@ base.archivesName = "${mod("id")}-${mod("version")}+$minecraft-$loader"
 dependencies {
     minecraft("com.mojang:minecraft:$minecraft")
 
-    implementation("net.fabricmc:fabric-loader:0.19.5")
+    implementation("net.fabricmc:fabric-loader:0.20.1")
     implementation("net.fabricmc.fabric-api:fabric-api:${deps("fabric_api")}")
 
     include(api(annotationProcessor("com.google.auto.service:auto-service:1.0")!!)!!)
@@ -71,7 +71,7 @@ loom {
         ideConfigGenerated(true)
         runDir = "../../run"
         programArgs("--username=Bawnorton", "--uuid=17c06cab-bf05-4ade-a8d6-ed14aaf70545")
-        appendProjectPathToConfigName = false
+        appendProjectPathToDisplayName = false
         name = "Fabric Client $minecraft"
     }
 

@@ -77,7 +77,7 @@ loom {
         ideConfigGenerated(true)
         runDir = "../../run"
         programArgs("--username=Bawnorton", "--uuid=17c06cab-bf05-4ade-a8d6-ed14aaf70545")
-        appendProjectPathToConfigName = false
+        appendProjectPathToDisplayName = false
         name = "Fabric Client $minecraft"
     }
 
